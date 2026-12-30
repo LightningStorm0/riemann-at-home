@@ -8,16 +8,16 @@ Levent Alpöge's Lean proof of the Riemann Hypothesis (17M) has 175,187 modules.
 - Code and instructions: https://github.com/riemann-at-home/riemann-at-home
 - Discuss on Hacker News: https://news.ycombinator.com/item?id=50594006
 - Raw data: https://riemann-at-home.github.io/riemann-at-home/data.json (format: CONTRACT.md in the repository)
-- Updated: 2026-12-30T15:20:34Z
+- Updated: 2026-12-30T15:35:23Z
 
 ## Totals
 
-- Builders: 82
+- Builders: 83
 - Modules built at least once: 175,187 of 175,187 (100.0%)
 - Modules built 3 or more times: 175,187
 - Whole proofs finished (17M): 35
 - Whole proofs finished (300K): 68
-- Whole proofs finished (ERH): 2
+- Whole proofs finished (ERH): 3
 
 ## Leaderboard
 
@@ -110,6 +110,10 @@ Levent Alpöge's Lean proof of the Riemann Hypothesis (17M) has 175,187 modules.
 73. Scottl4-lab (github.com/Scottl4-lab): 300K: all 803 modules in 303 h, Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz
 74. anand180 (github.com/anand180): 300K: all 803 modules in 1.3 h, Apple M4 Max
 
+### ERH proof built
+
+75. Alessandro Marchetti: ERH: all 1,081 modules in 0.1 h, Intel(R) Core(TM) i7-14700K
+
 ### Building now
 
 - Carl Aza: 759 of 803 300K modules (94.5%), Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
@@ -124,7 +128,7 @@ Levent Alpöge's Lean proof of the Riemann Hypothesis (17M) has 175,187 modules.
 - beammeupscottyyy (github.com/beammeupscottyyy): 18,636 of 175,187 17M modules (10.6%), Apple M3 Pro
 - beammeupscottyyy (github.com/beammeupscottyyy): 44 of 803 300K modules (5.5%), Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
 - Aerlinger (github.com/Aerlinger): 3,793 of 175,187 17M modules (2.2%), Apple M5 Pro
-- darrina (github.com/darrina): 1,078 of 175,187 17M modules (0.6%), Linux 6.18.60+rpt-rpi-2712
+- darrina (github.com/darrina): 1,079 of 175,187 17M modules (0.6%), Linux 6.18.60+rpt-rpi-2712
 - sergey9295 (github.com/sergey9295): 441 of 175,187 17M modules (0.3%), AMD Ryzen 5 5600X 6-Core Processor
 - Carl Aza: 252 of 175,187 17M modules (0.1%), Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
 - luvchurchill (github.com/luvchurchill): 1 of 175,187 17M modules (0.0%), Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz
@@ -179,7 +183,7 @@ We do not certify the mathematics. That the theorems state the Riemann Hypothesi
 
 We join the Lean and Mathlib communities in congratulating Levent Alpöge.
 
-Signatures so far: 73, in the order they first finished.
+Signatures so far: 74, in the order they first finished.
 - xangma (signed 2026-11-25): 17M BUILT, 300K BUILT, EXPORT REPRODUCED, 300K EXPORT REPRODUCED
 - jasonhansel (signed 2026-11-23): 17M BUILT, EXPORT REPRODUCED, RE-CHECKED: con-leche
 - derek-blanchette (signed 2026-11-23): 17M BUILT, 300K BUILT, EXPORT REPRODUCED, 300K EXPORT REPRODUCED
@@ -253,6 +257,7 @@ Signatures so far: 73, in the order they first finished.
 - Scottl4-lab (signed 2026-12-12): 300K BUILT
 - anand180 (first finished 2026-12-13, added from their build record): 300K BUILT, 300K EXPORT REPRODUCED
 - darrina (signed 2026-12-22): 300K BUILT, ERH BUILT
+- Alessandro Marchetti (first finished 2026-12-30, added from their build record): ERH BUILT, ERH EXPORT REPRODUCED
 
 Signing is on by default when a build qualifies; withdraw any time with `riemann-at-home sign --cancel`, or ask in an issue to be removed.
 
